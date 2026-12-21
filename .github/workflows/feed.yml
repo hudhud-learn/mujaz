@@ -1,0 +1,33 @@
+# Every 4 hours: headlines + links from official feeds. Any failure stops before the commit, so the old feed stays.
+# No secret, no account, no AI. Generated file: .github/feed/update.mjs
+name: feed
+on:
+  schedule: [{ cron: '23 */4 * * *' }]
+  workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: feed, cancel-in-progress: false }
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with: { ref: gh-pages }
+      - name: Build and check in a separate folder
+        run: node .github/feed/update.mjs feed "$RUNNER_TEMP/new"
+      - name: Publish
+        run: |
+          cp "$RUNNER_TEMP/new/links/v1/latest.json" feed/links/v1/latest.json
+          cp "$RUNNER_TEMP/new/v1/explained.json" feed/v1/explained.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed/links/v1/latest.json feed/v1/explained.json
+          git commit -m "Feed $(date -u '+%F %H:%M') UTC"
+          git push origin HEAD:gh-pages
+      - name: The public file is the new one
+        run: |
+          for _ in $(seq 40); do
+            sleep 10
+            curl -fsS "https://hudhud-learn.github.io/mujaz/feed/links/v1/latest.json?$RANDOM" | cmp -s - feed/links/v1/latest.json && { echo "public"; exit 0; }
+          done
+          echo "::error::pushed, but the public file is still old"; exit 1
