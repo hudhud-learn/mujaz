@@ -1,43 +1,48 @@
-# News every 30 minutes (Ahmad 22.12): headlines + links from official feeds.
-# GitHub drops many scheduled starts, so it is asked every 10 minutes and a run stops at once while the news is younger than 25 minutes. Any failure stops before the commit, so the old feed stays.
+# News every 30 minutes (Ahmad 22.12), with no Mac: headlines + links from official feeds.
+# GitHub drops most scheduled starts, so one run keeps going for about 5½ hours: every 5 minutes it looks at the age of the news and
+# publishes when it is 25+ minutes old; before it ends it starts the next run itself. The schedule only wakes it up again if the chain
+# ever breaks (concurrency keeps a single run going). A failed round keeps the old feed and the loop goes on.
 # No secret, no account, no AI. Generated file: .github/feed/update.mjs
 name: feed
 on:
   schedule: [{ cron: '4-59/10 * * * *' }]
   workflow_dispatch: {}
-permissions: { contents: write }
+permissions: { contents: write, actions: write }
 concurrency: { group: feed, cancel-in-progress: false }
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 345
     steps:
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
         with: { ref: gh-pages }
-      - name: Is it time?
-        id: due
+      - name: News every 30 minutes for 5½ hours
+        env: { GH_TOKEN: '${{ github.token }}' }
         run: |
-          at=$(jq -r .generatedAt feed/links/v1/latest.json); age=$(( $(date +%s) - $(date -d "$at" +%s) ))
-          echo "news is $((age / 60)) min old"
-          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || [ "$age" -ge 1500 ]; then echo "go=yes" >> "$GITHUB_OUTPUT"; fi
-      - name: Build and check in a separate folder
-        if: steps.due.outputs.go == 'yes'
-        run: node .github/feed/update.mjs feed "$RUNNER_TEMP/new"
-      - name: Publish
-        if: steps.due.outputs.go == 'yes'
-        run: |
-          cp "$RUNNER_TEMP/new/links/v1/latest.json" feed/links/v1/latest.json
-          cp "$RUNNER_TEMP/new/v1/explained.json" feed/v1/explained.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add feed/links/v1/latest.json feed/v1/explained.json
-          git commit -m "Feed $(date -u '+%F %H:%M') UTC"
-          git push origin HEAD:gh-pages
-      - name: The public file is the new one
-        if: steps.due.outputs.go == 'yes'
-        run: |
-          for _ in $(seq 40); do
-            sleep 10
-            curl -fsS "https://hudhud-learn.github.io/mujaz/feed/links/v1/latest.json?$RANDOM" | cmp -s - feed/links/v1/latest.json && { echo "public"; exit 0; }
+          end=$(( $(date +%s) + 330 * 60 ))
+          round() {
+            git pull -q --rebase origin gh-pages || return 1
+            at=$(jq -r .generatedAt feed/links/v1/latest.json); age=$(( $(date +%s) - $(date -d "$at" +%s) ))
+            [ "$age" -ge 1500 ] || return 0
+            echo "::group::$(date -u +%H:%M) news is $((age / 60)) min old: update"
+            rm -rf "$RUNNER_TEMP/new"
+            node .github/feed/update.mjs feed "$RUNNER_TEMP/new" || { echo "::endgroup::"; return 1; }
+            cp "$RUNNER_TEMP/new/links/v1/latest.json" feed/links/v1/latest.json
+            cp "$RUNNER_TEMP/new/v1/explained.json" feed/v1/explained.json
+            git add feed/links/v1/latest.json feed/v1/explained.json
+            git commit -qm "Feed $(date -u '+%F %H:%M') UTC" && { git push -q origin HEAD:gh-pages || { git pull -q --rebase origin gh-pages && git push -q origin HEAD:gh-pages; }; } || { echo "::endgroup::"; return 1; }
+            for _ in $(seq 40); do
+              sleep 10
+              curl -fsS "https://hudhud-learn.github.io/mujaz/feed/links/v1/latest.json?$RANDOM" | cmp -s - feed/links/v1/latest.json && { echo "public"; echo "::endgroup::"; return 0; }
+            done
+            echo "::warning::pushed, but the public file is still old"; echo "::endgroup::"
+          }
+          fails=0
+          while [ "$(date +%s)" -lt "$end" ]; do
+            if round; then fails=0; else fails=$((fails + 1)); echo "::warning::round failed ($fails in a row), the old feed stays"; fi
+            sleep 300
           done
-          echo "::error::pushed, but the public file is still old"; exit 1
+          gh workflow run feed.yml --ref gh-pages && echo "next run started"
+          [ "$fails" -lt 3 ]
