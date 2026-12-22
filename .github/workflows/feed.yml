@@ -1,8 +1,8 @@
-# Every 4 hours: headlines + links from official feeds. Any failure stops before the commit, so the old feed stays.
+# Every 30 minutes (Ahmad 22.12): headlines + links from official feeds. Any failure stops before the commit, so the old feed stays.
 # No secret, no account, no AI. Generated file: .github/feed/update.mjs
 name: feed
 on:
-  schedule: [{ cron: '23 */4 * * *' }]
+  schedule: [{ cron: '7,37 * * * *' }]
   workflow_dispatch: {}
 permissions: { contents: write }
 concurrency: { group: feed, cancel-in-progress: false }
