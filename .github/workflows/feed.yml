@@ -28,10 +28,15 @@ jobs:
             [ "$age" -ge 1500 ] || return 0
             echo "::group::$(date -u +%H:%M) news is $((age / 60)) min old: update"
             rm -rf "$RUNNER_TEMP/new"
-            node .github/feed/update.mjs feed "$RUNNER_TEMP/new" || { echo "::endgroup::"; return 1; }
+            mkdir -p feed/health/v1
+            if ! node .github/feed/update.mjs feed "$RUNNER_TEMP/new"; then
+              cp "$RUNNER_TEMP/new/health/v1/health.json" feed/health/v1/health.json 2>/dev/null && git add feed/health/v1/health.json && git commit -qm "Health $(date -u '+%F %H:%M') UTC: gate stopped the feed" && git push -q origin HEAD:gh-pages
+              echo "::endgroup::"; return 1
+            fi
             cp "$RUNNER_TEMP/new/links/v1/latest.json" feed/links/v1/latest.json
             cp "$RUNNER_TEMP/new/v1/explained.json" feed/v1/explained.json
-            git add feed/links/v1/latest.json feed/v1/explained.json
+            cp "$RUNNER_TEMP/new/health/v1/health.json" feed/health/v1/health.json
+            git add feed/links/v1/latest.json feed/v1/explained.json feed/health/v1/health.json
             git commit -qm "Feed $(date -u '+%F %H:%M') UTC" && { git push -q origin HEAD:gh-pages || { git pull -q --rebase origin gh-pages && git push -q origin HEAD:gh-pages; }; } || { echo "::endgroup::"; return 1; }
             for _ in $(seq 40); do
               sleep 10
