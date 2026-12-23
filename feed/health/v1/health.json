@@ -1,70 +1,70 @@
 {
  "version": 1,
- "at": "2026-12-23T11:05:41.619Z",
+ "at": "2026-12-23T11:31:18.980Z",
  "sources": {
   "destatis-press": {
-   "lastOk": "2026-12-23T11:05:41.619Z",
+   "lastOk": "2026-12-23T11:31:18.980Z",
    "failsInRow": 0,
    "items": 9
   },
   "ec-press": {
-   "lastOk": "2026-12-23T11:05:41.619Z",
+   "lastOk": "2026-12-23T11:31:18.980Z",
    "failsInRow": 0,
    "items": 8
   },
   "ep-press": {
-   "lastOk": "2026-12-23T11:05:41.619Z",
+   "lastOk": "2026-12-23T11:31:18.980Z",
    "failsInRow": 0,
    "items": 4
   },
   "bamf-news": {
-   "lastOk": "2026-12-23T11:05:41.619Z",
+   "lastOk": "2026-12-23T11:31:18.980Z",
    "failsInRow": 0,
    "items": 18
   },
   "bundesregierung": {
-   "lastOk": "2026-12-23T11:05:41.619Z",
+   "lastOk": "2026-12-23T11:31:18.980Z",
    "failsInRow": 0,
    "items": 5
   },
   "un-press": {
-   "lastOk": "2026-12-23T11:05:41.619Z",
+   "lastOk": "2026-12-23T11:31:18.980Z",
    "failsInRow": 0,
    "items": 8
   },
   "bgbl": {
-   "lastOk": "2026-12-23T11:05:41.619Z",
+   "lastOk": "2026-12-23T11:31:18.980Z",
    "failsInRow": 0,
    "items": 6
   },
   "ec-home": {
-   "lastOk": "2026-12-23T11:05:41.619Z",
+   "lastOk": "2026-12-23T11:31:18.980Z",
    "failsInRow": 0,
-   "items": 6
+   "items": 7
   },
   "breg-kompakt": {
-   "lastOk": "2026-12-23T11:05:41.619Z",
+   "lastOk": "2026-12-23T11:31:18.980Z",
    "failsInRow": 0,
    "items": 20
   },
   "bundestag-hib": {
-   "lastOk": "2026-12-23T11:05:41.619Z",
+   "lastOk": "2026-12-23T11:31:18.980Z",
    "failsInRow": 0,
-   "items": 9
+   "items": 12
   },
   "bmg": {
-   "lastOk": "2026-12-23T11:05:41.619Z",
+   "lastOk": "2026-12-23T11:31:18.980Z",
    "failsInRow": 0,
    "items": 47
   },
   "bmbfsfj": {
-   "lastOk": "2026-12-23T11:05:41.619Z",
+   "lastOk": "2026-12-23T11:31:18.980Z",
    "failsInRow": 0,
    "items": 20
   }
  },
  "counts": {
-  "headlines48h": 67,
+  "headlines48h": 76,
   "explained24h": 3,
   "explainedLive": 15,
   "emptySections": []
