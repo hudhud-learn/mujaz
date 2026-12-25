@@ -1,70 +1,70 @@
 {
  "version": 1,
- "at": "2026-12-25T14:19:31.527Z",
+ "at": "2026-12-25T14:45:07.135Z",
  "sources": {
   "destatis-press": {
-   "lastOk": "2026-12-25T14:19:31.527Z",
+   "lastOk": "2026-12-25T14:45:07.135Z",
    "failsInRow": 0,
    "items": 9
   },
   "ec-press": {
-   "lastOk": "2026-12-25T14:19:31.527Z",
+   "lastOk": "2026-12-25T14:45:07.135Z",
    "failsInRow": 0,
    "items": 7
   },
   "ep-press": {
-   "lastOk": "2026-12-25T14:19:31.527Z",
+   "lastOk": "2026-12-25T14:45:07.135Z",
    "failsInRow": 0,
    "items": 4
   },
   "bamf-news": {
-   "lastOk": "2026-12-25T14:19:31.527Z",
+   "lastOk": "2026-12-25T14:45:07.135Z",
    "failsInRow": 0,
    "items": 18
   },
   "bundesregierung": {
-   "lastOk": "2026-12-25T14:19:31.527Z",
+   "lastOk": "2026-12-25T14:45:07.135Z",
    "failsInRow": 0,
    "items": 5
   },
   "un-press": {
-   "lastOk": "2026-12-25T14:19:31.527Z",
+   "lastOk": "2026-12-25T14:45:07.135Z",
    "failsInRow": 0,
    "items": 8
   },
   "bgbl": {
-   "lastOk": "2026-12-25T14:19:31.527Z",
+   "lastOk": "2026-12-25T14:45:07.135Z",
    "failsInRow": 0,
    "items": 6
   },
   "ec-home": {
-   "lastOk": "2026-12-25T14:19:31.527Z",
+   "lastOk": "2026-12-25T14:45:07.135Z",
    "failsInRow": 0,
    "items": 7
   },
   "breg-kompakt": {
-   "lastOk": "2026-12-25T14:19:31.527Z",
+   "lastOk": "2026-12-25T14:45:07.135Z",
    "failsInRow": 0,
    "items": 19
   },
   "bundestag-hib": {
-   "lastOk": "2026-12-25T14:19:31.527Z",
+   "lastOk": "2026-12-25T14:45:07.135Z",
    "failsInRow": 0,
    "items": 13
   },
   "bmg": {
-   "lastOk": "2026-12-25T14:19:31.527Z",
+   "lastOk": "2026-12-25T14:45:07.135Z",
    "failsInRow": 0,
    "items": 47
   },
   "bmbfsfj": {
-   "lastOk": "2026-12-25T14:19:31.527Z",
+   "lastOk": "2026-12-25T14:45:07.135Z",
    "failsInRow": 0,
    "items": 20
   }
  },
  "counts": {
-  "headlines48h": 24,
+  "headlines48h": 4,
   "explained24h": 4,
   "explainedLive": 24,
   "emptySections": [
@@ -72,6 +72,7 @@
   ]
  },
  "warnings": [
+  "only 4 headlines in 48 h (min 10)",
   "no news in 48 h: strikes (hidden in the app)"
  ]
 }
