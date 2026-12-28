@@ -1,70 +1,70 @@
 {
  "version": 1,
- "at": "2026-12-28T09:22:09.833Z",
+ "at": "2026-12-28T09:47:46.812Z",
  "sources": {
   "destatis-press": {
-   "lastOk": "2026-12-28T09:22:09.833Z",
+   "lastOk": "2026-12-28T09:47:46.812Z",
    "failsInRow": 0,
    "items": 9
   },
   "ec-press": {
-   "lastOk": "2026-12-28T09:22:09.833Z",
+   "lastOk": "2026-12-28T09:47:46.812Z",
    "failsInRow": 0,
    "items": 7
   },
   "ep-press": {
-   "lastOk": "2026-12-28T09:22:09.833Z",
+   "lastOk": "2026-12-28T09:47:46.812Z",
    "failsInRow": 0,
    "items": 4
   },
   "bamf-news": {
-   "lastOk": "2026-12-28T09:22:09.833Z",
+   "lastOk": "2026-12-28T09:47:46.812Z",
    "failsInRow": 0,
    "items": 18
   },
   "bundesregierung": {
-   "lastOk": "2026-12-28T09:22:09.833Z",
+   "lastOk": "2026-12-28T09:47:46.812Z",
    "failsInRow": 0,
-   "items": 5
+   "items": 6
   },
   "un-press": {
-   "lastOk": "2026-12-28T09:22:09.833Z",
+   "lastOk": "2026-12-28T09:47:46.812Z",
    "failsInRow": 0,
    "items": 8
   },
   "bgbl": {
-   "lastOk": "2026-12-28T09:22:09.833Z",
+   "lastOk": "2026-12-28T09:47:46.812Z",
    "failsInRow": 0,
    "items": 6
   },
   "ec-home": {
-   "lastOk": "2026-12-28T09:22:09.833Z",
+   "lastOk": "2026-12-28T09:47:46.812Z",
    "failsInRow": 0,
    "items": 7
   },
   "breg-kompakt": {
-   "lastOk": "2026-12-28T09:22:09.833Z",
+   "lastOk": "2026-12-28T09:47:46.812Z",
    "failsInRow": 0,
    "items": 19
   },
   "bundestag-hib": {
-   "lastOk": "2026-12-28T09:22:09.833Z",
+   "lastOk": "2026-12-28T09:47:46.812Z",
    "failsInRow": 0,
    "items": 13
   },
   "bmg": {
-   "lastOk": "2026-12-28T09:22:09.833Z",
+   "lastOk": "2026-12-28T09:47:46.812Z",
    "failsInRow": 0,
    "items": 47
   },
   "bmbfsfj": {
-   "lastOk": "2026-12-28T09:22:09.833Z",
+   "lastOk": "2026-12-28T09:47:46.812Z",
    "failsInRow": 0,
    "items": 20
   }
  },
  "counts": {
-  "headlines48h": 0,
+  "headlines48h": 1,
   "explained24h": 4,
   "explainedLive": 37,
   "emptySections": [
@@ -72,7 +72,7 @@
   ]
  },
  "warnings": [
-  "only 0 headlines in 48 h (min 10)",
+  "only 1 headlines in 48 h (min 10)",
   "no news in 48 h: strikes (hidden in the app)"
  ]
 }
