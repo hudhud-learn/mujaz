@@ -1,73 +1,71 @@
 {
  "version": 1,
- "at": "2026-12-29T09:49:16.645Z",
+ "at": "2026-12-29T10:15:30.824Z",
  "sources": {
   "destatis-press": {
-   "lastOk": "2026-12-29T09:49:16.645Z",
+   "lastOk": "2026-12-29T10:15:30.824Z",
    "failsInRow": 0,
    "items": 9
   },
   "ec-press": {
-   "lastOk": "2026-12-29T09:49:16.645Z",
+   "lastOk": "2026-12-29T10:15:30.824Z",
    "failsInRow": 0,
    "items": 7
   },
   "ep-press": {
-   "lastOk": "2026-12-29T09:49:16.645Z",
+   "lastOk": "2026-12-29T10:15:30.824Z",
    "failsInRow": 0,
    "items": 4
   },
   "bamf-news": {
-   "lastOk": "2026-12-29T09:49:16.645Z",
+   "lastOk": "2026-12-29T10:15:30.824Z",
    "failsInRow": 0,
    "items": 18
   },
   "bundesregierung": {
-   "lastOk": "2026-12-29T09:23:40.945Z",
-   "failsInRow": 1,
-   "lastError": "HTTP 400",
-   "items": 0
+   "lastOk": "2026-12-29T10:15:30.824Z",
+   "failsInRow": 0,
+   "items": 7
   },
   "un-press": {
-   "lastOk": "2026-12-29T09:49:16.645Z",
+   "lastOk": "2026-12-29T10:15:30.824Z",
    "failsInRow": 0,
    "items": 9
   },
   "bgbl": {
    "lastOk": "2026-12-29T09:23:40.945Z",
-   "failsInRow": 1,
-   "lastError": "fetch failed",
+   "failsInRow": 2,
+   "lastError": "The operation was aborted due to timeout",
    "items": 0
   },
   "ec-home": {
-   "lastOk": "2026-12-29T09:49:16.645Z",
+   "lastOk": "2026-12-29T10:15:30.824Z",
    "failsInRow": 0,
    "items": 7
   },
   "breg-kompakt": {
-   "lastOk": "2026-12-29T09:23:40.945Z",
-   "failsInRow": 1,
-   "lastError": "HTTP 400",
-   "items": 0
+   "lastOk": "2026-12-29T10:15:30.824Z",
+   "failsInRow": 0,
+   "items": 19
   },
   "bundestag-hib": {
-   "lastOk": "2026-12-29T09:49:16.645Z",
+   "lastOk": "2026-12-29T10:15:30.824Z",
    "failsInRow": 0,
    "items": 5
   },
   "bmg": {
-   "lastOk": "2026-12-29T09:49:16.645Z",
+   "lastOk": "2026-12-29T10:15:30.824Z",
    "failsInRow": 0,
    "items": 47
   },
   "bmbfsfj": {
-   "lastOk": "2026-12-29T09:49:16.645Z",
+   "lastOk": "2026-12-29T10:15:30.824Z",
    "failsInRow": 0,
    "items": 20
   }
  },
  "counts": {
-  "headlines48h": 26,
+  "headlines48h": 28,
   "explained24h": 3,
   "explainedLive": 40,
   "emptySections": []
