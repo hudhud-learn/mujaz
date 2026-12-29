@@ -1,74 +1,78 @@
 {
  "version": 1,
- "at": "2026-12-29T10:15:30.824Z",
+ "at": "2026-12-29T10:41:35.342Z",
  "sources": {
   "destatis-press": {
-   "lastOk": "2026-12-29T10:15:30.824Z",
+   "lastOk": "2026-12-29T10:41:35.342Z",
    "failsInRow": 0,
    "items": 9
   },
   "ec-press": {
-   "lastOk": "2026-12-29T10:15:30.824Z",
+   "lastOk": "2026-12-29T10:41:35.342Z",
    "failsInRow": 0,
    "items": 7
   },
   "ep-press": {
-   "lastOk": "2026-12-29T10:15:30.824Z",
+   "lastOk": "2026-12-29T10:41:35.342Z",
    "failsInRow": 0,
    "items": 4
   },
   "bamf-news": {
-   "lastOk": "2026-12-29T10:15:30.824Z",
+   "lastOk": "2026-12-29T10:41:35.342Z",
    "failsInRow": 0,
    "items": 18
   },
   "bundesregierung": {
    "lastOk": "2026-12-29T10:15:30.824Z",
-   "failsInRow": 0,
-   "items": 7
+   "failsInRow": 1,
+   "lastError": "HTTP 400",
+   "items": 0
   },
   "un-press": {
-   "lastOk": "2026-12-29T10:15:30.824Z",
+   "lastOk": "2026-12-29T10:41:35.342Z",
    "failsInRow": 0,
    "items": 9
   },
   "bgbl": {
    "lastOk": "2026-12-29T09:23:40.945Z",
-   "failsInRow": 2,
+   "failsInRow": 3,
    "lastError": "The operation was aborted due to timeout",
    "items": 0
   },
   "ec-home": {
-   "lastOk": "2026-12-29T10:15:30.824Z",
+   "lastOk": "2026-12-29T10:41:35.342Z",
    "failsInRow": 0,
    "items": 7
   },
   "breg-kompakt": {
    "lastOk": "2026-12-29T10:15:30.824Z",
-   "failsInRow": 0,
-   "items": 19
+   "failsInRow": 1,
+   "lastError": "HTTP 400",
+   "items": 0
   },
   "bundestag-hib": {
-   "lastOk": "2026-12-29T10:15:30.824Z",
+   "lastOk": "2026-12-29T10:41:35.342Z",
    "failsInRow": 0,
-   "items": 5
+   "items": 10
   },
   "bmg": {
-   "lastOk": "2026-12-29T10:15:30.824Z",
+   "lastOk": "2026-12-29T10:41:35.342Z",
    "failsInRow": 0,
    "items": 47
   },
   "bmbfsfj": {
-   "lastOk": "2026-12-29T10:15:30.824Z",
+   "lastOk": "2026-12-29T10:41:35.342Z",
    "failsInRow": 0,
    "items": 20
   }
  },
  "counts": {
-  "headlines48h": 28,
+  "headlines48h": 35,
   "explained24h": 3,
   "explainedLive": 40,
   "emptySections": []
  },
- "warnings": []
+ "warnings": [
+  "source bgbl failed 3 times in a row (The operation was aborted due to timeout)"
+ ]
 }
