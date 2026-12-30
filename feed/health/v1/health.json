@@ -1,73 +1,75 @@
 {
  "version": 1,
- "at": "2026-12-30T05:37:28.859Z",
+ "at": "2026-12-30T06:03:05.844Z",
  "sources": {
   "destatis-press": {
-   "lastOk": "2026-12-30T05:37:28.859Z",
+   "lastOk": "2026-12-30T06:03:05.844Z",
    "failsInRow": 0,
    "items": 9
   },
   "ec-press": {
-   "lastOk": "2026-12-30T05:37:28.859Z",
+   "lastOk": "2026-12-30T06:03:05.844Z",
    "failsInRow": 0,
    "items": 6
   },
   "ep-press": {
-   "lastOk": "2026-12-30T05:37:28.859Z",
+   "lastOk": "2026-12-30T06:03:05.844Z",
    "failsInRow": 0,
    "items": 4
   },
   "bamf-news": {
-   "lastOk": "2026-12-30T05:37:28.859Z",
+   "lastOk": "2026-12-30T06:03:05.844Z",
    "failsInRow": 0,
    "items": 18
   },
   "bundesregierung": {
-   "lastOk": "2026-12-30T05:37:28.859Z",
+   "lastOk": "2026-12-30T06:03:05.844Z",
    "failsInRow": 0,
    "items": 7
   },
   "un-press": {
-   "lastOk": "2026-12-30T05:37:28.859Z",
+   "lastOk": "2026-12-30T06:03:05.844Z",
    "failsInRow": 0,
    "items": 9
   },
   "bgbl": {
-   "lastOk": "2026-12-30T05:37:28.859Z",
+   "lastOk": "2026-12-30T06:03:05.844Z",
    "failsInRow": 0,
    "items": 5
   },
   "ec-home": {
-   "lastOk": "2026-12-30T05:37:28.859Z",
+   "lastOk": "2026-12-30T06:03:05.844Z",
    "failsInRow": 0,
    "items": 7
   },
   "breg-kompakt": {
-   "lastOk": "2026-12-30T05:37:28.859Z",
+   "lastOk": "2026-12-30T06:03:05.844Z",
    "failsInRow": 0,
    "items": 19
   },
   "bundestag-hib": {
-   "lastOk": "2026-12-30T05:37:28.859Z",
+   "lastOk": "2026-12-30T06:03:05.844Z",
    "failsInRow": 0,
    "items": 10
   },
   "bmg": {
-   "lastOk": "2026-12-30T05:37:28.859Z",
+   "lastOk": "2026-12-30T06:03:05.844Z",
    "failsInRow": 0,
    "items": 47
   },
   "bmbfsfj": {
-   "lastOk": "2026-12-30T05:37:28.859Z",
+   "lastOk": "2026-12-30T06:03:05.844Z",
    "failsInRow": 0,
    "items": 20
   }
  },
  "counts": {
   "headlines48h": 43,
-  "explained24h": 3,
+  "explained24h": 0,
   "explainedLive": 40,
   "emptySections": []
  },
- "warnings": []
+ "warnings": [
+  "only 0 explained items in 24 h (min 3)"
+ ]
 }
