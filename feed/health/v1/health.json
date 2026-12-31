@@ -1,71 +1,70 @@
 {
  "version": 1,
- "at": "2026-12-31T22:00:03.203Z",
+ "at": "2026-12-31T22:25:47.523Z",
  "sources": {
   "destatis-press": {
-   "lastOk": "2026-12-31T22:00:03.203Z",
+   "lastOk": "2026-12-31T22:25:47.523Z",
    "failsInRow": 0,
    "items": 9
   },
   "ec-press": {
-   "lastOk": "2026-12-31T22:00:03.203Z",
+   "lastOk": "2026-12-31T22:25:47.523Z",
    "failsInRow": 0,
    "items": 3
   },
   "ep-press": {
-   "lastOk": "2026-12-31T22:00:03.203Z",
+   "lastOk": "2026-12-31T22:25:47.523Z",
    "failsInRow": 0,
    "items": 4
   },
   "bamf-news": {
-   "lastOk": "2026-12-31T22:00:03.203Z",
+   "lastOk": "2026-12-31T22:25:47.523Z",
    "failsInRow": 0,
    "items": 18
   },
   "bundesregierung": {
-   "lastOk": "2026-12-31T22:00:03.203Z",
+   "lastOk": "2026-12-31T22:25:47.523Z",
    "failsInRow": 0,
    "items": 7
   },
   "un-press": {
-   "lastOk": "2026-12-31T22:00:03.203Z",
+   "lastOk": "2026-12-31T22:25:47.523Z",
    "failsInRow": 0,
-   "items": 10
+   "items": 9
   },
   "bgbl": {
-   "lastOk": "2026-12-31T21:34:27.934Z",
-   "failsInRow": 1,
-   "lastError": "fetch failed",
-   "items": 0
+   "lastOk": "2026-12-31T22:25:47.523Z",
+   "failsInRow": 0,
+   "items": 5
   },
   "ec-home": {
-   "lastOk": "2026-12-31T22:00:03.203Z",
+   "lastOk": "2026-12-31T22:25:47.523Z",
    "failsInRow": 0,
    "items": 7
   },
   "breg-kompakt": {
-   "lastOk": "2026-12-31T22:00:03.203Z",
+   "lastOk": "2026-12-31T22:25:47.523Z",
    "failsInRow": 0,
    "items": 19
   },
   "bundestag-hib": {
-   "lastOk": "2026-12-31T22:00:03.203Z",
+   "lastOk": "2026-12-31T22:25:47.523Z",
    "failsInRow": 0,
    "items": 13
   },
   "bmg": {
-   "lastOk": "2026-12-31T22:00:03.203Z",
+   "lastOk": "2026-12-31T22:25:47.523Z",
    "failsInRow": 0,
    "items": 47
   },
   "bmbfsfj": {
-   "lastOk": "2026-12-31T22:00:03.203Z",
+   "lastOk": "2026-12-31T22:25:47.523Z",
    "failsInRow": 0,
    "items": 20
   }
  },
  "counts": {
-  "headlines48h": 20,
+  "headlines48h": 19,
   "explained24h": 0,
   "explainedLive": 39,
   "emptySections": [
