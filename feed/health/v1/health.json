@@ -1,64 +1,65 @@
 {
  "version": 1,
- "at": "2027-01-01T03:58:47.544Z",
+ "at": "2027-01-01T04:24:43.326Z",
  "sources": {
   "destatis-press": {
-   "lastOk": "2027-01-01T03:58:47.544Z",
+   "lastOk": "2027-01-01T04:24:43.326Z",
    "failsInRow": 0,
    "items": 9
   },
   "ec-press": {
-   "lastOk": "2027-01-01T03:58:47.544Z",
+   "lastOk": "2027-01-01T04:24:43.326Z",
    "failsInRow": 0,
    "items": 3
   },
   "ep-press": {
-   "lastOk": "2027-01-01T03:58:47.544Z",
+   "lastOk": "2027-01-01T04:24:43.326Z",
    "failsInRow": 0,
    "items": 4
   },
   "bamf-news": {
-   "lastOk": "2027-01-01T03:58:47.544Z",
+   "lastOk": "2027-01-01T04:24:43.326Z",
    "failsInRow": 0,
    "items": 18
   },
   "bundesregierung": {
-   "lastOk": "2027-01-01T03:58:47.544Z",
+   "lastOk": "2027-01-01T04:24:43.326Z",
    "failsInRow": 0,
    "items": 7
   },
   "un-press": {
-   "lastOk": "2027-01-01T03:58:47.544Z",
+   "lastOk": "2027-01-01T04:24:43.326Z",
    "failsInRow": 0,
    "items": 9
   },
   "bgbl": {
    "lastOk": "2027-01-01T03:58:47.544Z",
-   "failsInRow": 0,
-   "items": 5
+   "failsInRow": 1,
+   "lastError": "The operation was aborted due to timeout",
+   "items": 0
   },
   "ec-home": {
-   "lastOk": "2027-01-01T03:58:47.544Z",
+   "lastOk": "2027-01-01T04:24:43.326Z",
    "failsInRow": 0,
    "items": 7
   },
   "breg-kompakt": {
-   "lastOk": "2027-01-01T03:58:47.544Z",
+   "lastOk": "2027-01-01T04:24:43.326Z",
    "failsInRow": 0,
    "items": 19
   },
   "bundestag-hib": {
-   "lastOk": "2027-01-01T03:58:47.544Z",
+   "lastOk": "2027-01-01T04:24:43.326Z",
    "failsInRow": 0,
    "items": 13
   },
   "bmg": {
-   "lastOk": "2027-01-01T03:58:47.544Z",
+   "lastOk": "2027-01-01T04:24:43.326Z",
    "failsInRow": 0,
    "items": 47
   },
   "bmbfsfj": {
-   "lastOk": "2027-01-01T03:58:47.544Z",
+   "lastOk": "2027-01-01T04:24:43.326Z",
    "failsInRow": 0,
    "items": 20
   }
