@@ -1,78 +1,77 @@
 {
  "version": 1,
- "at": "2027-01-01T20:40:35.605Z",
+ "at": "2027-01-01T21:16:11.088Z",
  "sources": {
   "destatis-press": {
-   "lastOk": "2027-01-01T20:40:35.605Z",
+   "lastOk": "2027-01-01T21:16:11.088Z",
    "failsInRow": 0,
    "items": 9
   },
   "ec-press": {
-   "lastOk": "2027-01-01T20:40:35.605Z",
+   "lastOk": "2027-01-01T21:16:11.088Z",
    "failsInRow": 0,
    "items": 4
   },
   "ep-press": {
-   "lastOk": "2027-01-01T20:40:35.605Z",
+   "lastOk": "2027-01-01T21:16:11.088Z",
    "failsInRow": 0,
    "items": 4
   },
   "bamf-news": {
-   "lastOk": "2027-01-01T20:40:35.605Z",
+   "lastOk": "2027-01-01T21:16:11.088Z",
    "failsInRow": 0,
    "items": 18
   },
   "bundesregierung": {
-   "lastOk": "2027-01-01T20:40:35.605Z",
+   "lastOk": "2027-01-01T21:16:11.088Z",
    "failsInRow": 0,
    "items": 7
   },
   "un-press": {
-   "lastOk": "2027-01-01T20:40:35.605Z",
+   "lastOk": "2027-01-01T21:16:11.088Z",
    "failsInRow": 0,
    "items": 9
   },
   "bgbl": {
-   "lastOk": "2027-01-01T20:40:35.605Z",
+   "lastOk": "2027-01-01T21:16:11.088Z",
    "failsInRow": 0,
    "items": 5
   },
   "ec-home": {
-   "lastOk": "2027-01-01T20:40:35.605Z",
+   "lastOk": "2027-01-01T21:16:11.088Z",
    "failsInRow": 0,
    "items": 7
   },
   "breg-kompakt": {
-   "lastOk": "2027-01-01T20:40:35.605Z",
+   "lastOk": "2027-01-01T21:16:11.088Z",
    "failsInRow": 0,
    "items": 19
   },
   "bundestag-hib": {
-   "lastOk": "2027-01-01T20:40:35.605Z",
+   "lastOk": "2027-01-01T21:16:11.088Z",
    "failsInRow": 0,
    "items": 13
   },
   "bmg": {
-   "lastOk": "2027-01-01T20:40:35.605Z",
+   "lastOk": "2027-01-01T21:16:11.088Z",
    "failsInRow": 0,
    "items": 47
   },
   "bmbfsfj": {
-   "lastOk": "2027-01-01T20:40:35.605Z",
+   "lastOk": "2027-01-01T21:16:11.088Z",
    "failsInRow": 0,
    "items": 20
   }
  },
  "counts": {
   "headlines48h": 31,
-  "explained24h": 0,
-  "explainedLive": 39,
+  "explained24h": 4,
+  "explainedLive": 43,
   "emptySections": [
    "strikes"
   ]
  },
  "warnings": [
-  "only 0 explained items in 24 h (min 3)",
   "no news in 48 h: strikes (hidden in the app)"
  ]
 }
